@@ -1,0 +1,5 @@
+﻿<Solution>
+  <Project Path="ContactsConsoleApp-PresentationLayer/ContactsConsoleApp-PresentationLayer.csproj" Id="d9cf612c-e3b3-463a-a599-85e223acf9ca" />
+  <Project Path="ContactsBusinessLayer/ContactsBusinessLayer.csproj" Id="6ce62559-898e-438a-9298-0a5612585ef8" />
+  <Project Path="ContactsDataAccessLayer/ContactsDataAccessLayer.csproj" Id="e91d075a-b82e-4141-adc2-ca1d832d8928" />
+</Solution>
